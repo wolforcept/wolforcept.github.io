@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CraftTweaker · Hearthwell</title>
+    <link rel="icon" href="assets/hearthwell128.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/site.css" rel="stylesheet">
+    <script src="js/layout.js"></script>
+</head>
+
+<body>
+    <site-nav active="ct"></site-nav>
+
+    <main class="container py-5">
+        <h1 class="mb-3">CraftTweaker Documentation</h1>
+        <p class="lead">The methods available to use in ZenScript files.</p>
+        <p class="text-body-secondary">All methods are also listed in game with <code>/ct dumpzs</code>.</p>
+
+        <h2 class="h4 mt-5 mb-3">Adding recipes</h2>
+
+        <div class="method">
+            <code>mods.hwell.addCustomCore(String coreRegistryName, String coreLocalizedName, int graftCost, int base_color, int border_color);</code>
+            <p>Add a new Custom Core. May only be called in files with <code>#loader hwell_core_recipes</code>.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addCustomCoreRecipe(String coreRegistryName, String shardRegName, IItemStack[] outputs, IItemStack[] inputs)</code>
+            <p>Add a recipe for a specific core. Overrides the existing recipe for that shard, if there is one.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addChargerRecipe(IItemStack input, int power)</code>
+            <p>Add a recipe for the Charger.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addChargerRecipe(IItemStack input, IItemStack output, int power)</code>
+            <p>Add a recipe for the Charger that outputs a byproduct from the top.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addCrushingBlockRecipe(IItemStack input, IItemStack[] outputs, double[] probabilities)</code>
+            <p>Add a recipe for the Crushing Block. The number of probabilities must match the number of outputs. If
+                the probabilities don't sum to 1, there is a chance of no output.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addFreezerRecipe(IFluidStack input, IItemStack[] outputs)</code>
+            <p>Add a recipe for the Freezer. With more than one output, a random one is selected.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addGrinderRecipe(IItemStack input, IItemStack output, String[] grinding_wheel_names)</code>
+            <p>Add a recipe for the Grinder. Grinding wheel names: <code>"iron"</code>,
+                <code>"diamond"</code> and <code>"crystal"</code>.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addPullerRecipe(IItemStack output, double prob, IItemStack filter)</code>
+            <p>Add a recipe for the Puller. The probability depends on the sum of all probabilities. A filter must be
+                provided.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addSeedOfLifeRecipe(IItemStack input)</code>
+            <p>Add a new block for the Seed of Life to be right clicked on.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addTubeRecipe(IItemStack input, FluidStack output)</code>
+            <p>Add a recipe for the Tube with a liquid output.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addTubeRecipe(IItemStack input, IItemStack output)</code>
+            <p>Add a recipe for the Tube with a solid block output.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addSeparatorSeparator(IItemStack input, IItemStack leftOutput, IItemStack rightOutput)</code>
+            <p>Add a recipe for the Separator that outputs only two items.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addSeparatorRecipe(IItemStack input, IItemStack leftOutput, IItemStack rightOutput, IItemStack backOutput)</code>
+            <p>Add a recipe for the Separator that outputs all three items.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addPowerCrystalNucleous(IItemStack item, String name, int power, int range, float purity)</code>
+            <p>Add a new item to be used as a Nucleus in the Power Crystal recipe.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addPowerCrystalRelay(IItemStack item, String name, int power, int range, float purity)</code>
+            <p>Add a new item to be used as a Relay in the Power Crystal recipe.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addPowerCrystalScreen(IItemStack item, String name, int power, int range, float purity)</code>
+            <p>Add a new item to be used as a Screen in the Power Crystal recipe.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.addNetherPortalRecipe(IItemStack input, IItemStack output)</code>
+            <p>Add a new transformation recipe through the nether portal. 1 to 1 transformations only; the item count
+                can't be changed.</p>
+        </div>
+
+        <h2 class="h4 mt-5 mb-3">Removing recipes</h2>
+
+        <div class="method">
+            <code>mods.hwell.removeChargerRecipe(IItemStack input)</code>
+            <p>Remove a recipe for the Charger.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeCrushingBlockRecipe(IItemStack input)</code>
+            <p>Remove a recipe for the Crushing Block.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeFreezerRecipe(IFluidStack input)</code>
+            <p>Remove a recipe for the Freezer.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeGrinderRecipe(IItemStack input)</code>
+            <p>Remove a recipe for the Grinder.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removePullerRecipe(IItemStack output)</code>
+            <p>Remove a recipe for the Puller.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeRepairingPasteRecipe(IItemStack input)</code>
+            <p>Remove an item with durability from the items the Repairing Paste can repair.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeSeedOfLifeRecipe(IItemStack input)</code>
+            <p>Remove a block from the blocks the Seed of Life can be right clicked on.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeTubeRecipe(IItemStack input)</code>
+            <p>Remove a recipe for the Tube, with either a liquid or a solid block output.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeSeparatorSeparator(IItemStack input)</code>
+            <p>Remove a recipe for the Separator.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removePowerCrystalNucleous(IItemStack item)</code>
+            <p>Remove a Nucleus item.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removePowerCrystalRelay(IItemStack item)</code>
+            <p>Remove a Relay item.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removePowerCrystalScreen(IItemStack item)</code>
+            <p>Remove a Screen item.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeNetherPortalRecipe(IItemStack input)</code>
+            <p>Remove a nether portal transformation recipe.</p>
+        </div>
+        <div class="method">
+            <code>mods.hwell.removeMutatorRecipe(IItemStack input)</code>
+            <p>Remove an item from a Mutator recipe.</p>
+        </div>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

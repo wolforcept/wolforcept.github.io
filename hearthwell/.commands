@@ -1,0 +1,13 @@
+[
+  {
+    "name": "$(play) Serve",
+    "command": "python3 -m http.server 80",
+    "type": "shell",
+    "color": "#39ff88"
+  },
+  {
+    "name": "$(globe) Open",
+    "command": "open http://localhost/",
+    "type": "shell"
+  }
+]

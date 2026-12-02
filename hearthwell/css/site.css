@@ -1,0 +1,305 @@
+:root {
+    --hw-accent: #9b7fe0;
+    --hw-accent-soft: rgba(155, 127, 224, 0.15);
+    --hw-bg: #0f1117;
+    --hw-surface: #171a23;
+    --hw-border: #262a36;
+}
+
+[data-bs-theme="dark"] {
+    --bs-body-bg: var(--hw-bg);
+    --bs-body-color: #d5d8e0;
+    --bs-border-color: var(--hw-border);
+    --bs-link-color-rgb: 177, 156, 236;
+    --bs-link-hover-color-rgb: 205, 190, 248;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Soft purple glow in the top-left corner, fixed to the viewport (does not scroll). */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(ellipse 1000px 550px at 220px 160px, rgba(155, 127, 224, 0.2), transparent 70%);
+}
+
+.pixelated {
+    image-rendering: pixelated;
+}
+
+/* Shared layout elements (js/layout.js): layout as if their content sat directly in <body>, so sticky-top works. */
+site-nav,
+site-footer {
+    display: contents;
+}
+
+/* "Old version" banner above the navbar */
+
+.legacy-banner {
+    background: #2a2145;
+    border-bottom: 1px solid #5b4a8f;
+    color: #d6ccf5;
+    font-size: 0.875rem;
+    padding: 0.5rem 0;
+}
+
+.legacy-banner .container {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.legacy-banner svg {
+    flex-shrink: 0;
+}
+
+.legacy-banner a {
+    color: #c3b2ff;
+    font-weight: 600;
+    text-underline-offset: 2px;
+}
+
+.legacy-banner a:hover {
+    color: #e6deff;
+}
+
+/* Navbar */
+
+.navbar {
+    background: rgba(15, 17, 23, 0.9);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--hw-border);
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.navbar .nav-link.active {
+    color: var(--hw-accent) !important;
+}
+
+/* Hero */
+
+.hero {
+    padding: 4rem 0 1rem;
+}
+
+.hero-logo {
+    width: 160px;
+    height: 160px;
+}
+
+.hero h1 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.btn-accent {
+    --bs-btn-bg: var(--hw-accent);
+    --bs-btn-border-color: var(--hw-accent);
+    --bs-btn-color: #fff;
+    --bs-btn-hover-bg: #866bd0;
+    --bs-btn-hover-border-color: #866bd0;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #7459c0;
+}
+
+/* Feature rows */
+
+.feature {
+    padding: 2.5rem 0;
+    border-bottom: 1px solid var(--hw-border);
+}
+
+.feature:last-child {
+    border-bottom: none;
+}
+
+.feature h3 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.feature-media {
+    text-align: center;
+}
+
+.feature-media img {
+    max-width: 100%;
+    max-height: 420px;
+    height: auto;
+    object-fit: contain;
+}
+
+.item-card {
+    background: var(--hw-surface);
+    border: 1px solid var(--hw-border);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    height: 100%;
+}
+
+.item-card img {
+    width: 64px;
+    height: 64px;
+}
+
+.item-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.figure-wide {
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid var(--hw-border);
+}
+
+/* Core recipe tables */
+
+.core-table {
+    background: var(--hw-surface);
+    border: 1px solid var(--hw-border);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    height: 100%;
+}
+
+.core-table h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+.core-table h4 img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.core-table .table {
+    --bs-table-bg: transparent;
+}
+
+.core-table th {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--bs-secondary-color);
+}
+
+.shard-icon {
+    height: 24px;
+}
+
+/* Keep dark items (coal, black shard) visible on the dark surface. */
+.shard-icon,
+img.block-icon,
+.core-table h4 img {
+    filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.35));
+}
+
+.block-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-right: 0.6rem;
+    vertical-align: middle;
+}
+
+/* CraftTweaker docs */
+
+.method {
+    background: var(--hw-surface);
+    border: 1px solid var(--hw-border);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.method > code {
+    display: block;
+    color: #cbb9ff;
+    font-size: 0.9rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.method p {
+    margin: 0.5rem 0 0;
+    color: var(--bs-secondary-color);
+}
+
+/* Changelog */
+
+.release {
+    background: var(--hw-surface);
+    border: 1px solid var(--hw-border);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    scroll-margin-top: 5rem;
+}
+
+.release h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.release-summary {
+    border-left: 3px solid var(--hw-accent);
+    padding-left: 1rem;
+    color: var(--bs-secondary-color);
+}
+
+.release h3 {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 1.25rem 0 0.5rem;
+}
+
+.release h3.new { color: #6fd39a; }
+.release h3.balance { color: #e3b75c; }
+.release h3.fixes { color: #e88080; }
+.release h3.other { color: #8fb4ec; }
+
+.release ul {
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+}
+
+.release li {
+    margin-bottom: 0.25rem;
+}
+
+.version-index a {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Footer */
+
+footer {
+    border-top: 1px solid var(--hw-border);
+    color: var(--bs-secondary-color);
+    font-size: 0.9rem;
+}

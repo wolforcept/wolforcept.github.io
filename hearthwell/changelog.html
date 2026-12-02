@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Changelog · Hearthwell</title>
+    <link rel="icon" href="assets/hearthwell128.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/site.css" rel="stylesheet">
+    <script src="js/layout.js"></script>
+</head>
+
+<body>
+    <site-nav active="changelog"></site-nav>
+
+    <main class="container py-5">
+        <h1 class="mb-4">Changelog</h1>
+
+        <nav class="version-index d-flex flex-wrap gap-2 mb-5" aria-label="Versions">
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.6">0.6</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.5.2">0.5.2</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.5.1">0.5.1</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.4.2">0.4.2</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.4.1">0.4.1</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.4">0.4</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.3.1">0.3.1</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.3">0.3</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.2.1">0.2.1</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.2">0.2</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.1.1">0.1.1</a>
+            <a class="btn btn-sm btn-outline-secondary" href="#v0.1">0.1</a>
+        </nav>
+
+        <article class="release" id="v0.6">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.6</h2>
+                <span class="text-body-secondary">Soon™</span>
+            </div>
+            <div class="release-summary">
+                <p>First update of 2020! Hearthwell is now one year old, and it is still such a baby.</p>
+                <p class="mb-0">Hearthwell now depends on Mechanics, a library that also adds a couple of...
+                    well... mechanics. Useful for modpack makers!</p>
+            </div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Changed recipe of Mysterious Fertilizer to craft only two.</li>
+                <li>Changed chance to grow a Mysterious Tree with Mysterious Fertilizer to 100% as it was very annoying.</li>
+                <li>Changed <code>mystSaplingRequireSky</code> config to <code>mystFertilizerRequireSky</code> because that's what it is.</li>
+                <li>Added a small chance for Mysterious Leaves to drop random shards.</li>
+                <li>Renamed Power Crystals to Power Nodes.</li>
+                <li>Added a new machine: the Power Node Builder.</li>
+                <li>Added a new block: the Overcharged Block. Used in recipes and builds.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Added a config to change the number of Graft Blocks a Grafting Tray creates from a single Core Block.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.5.2">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.5.2</h2>
+                <span class="text-body-secondary">2 October 2019</span>
+            </div>
+            <div class="release-summary"><p class="mb-0">Small update with bugfixes.</p></div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added JEI integration for grafting.</li>
+                <li>Added a Mutator recipe for Bucket of Milk.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Balanced the costs of the Core Grafts.</li>
+                <li>Added a config to change the Inert Seed grow distance.</li>
+                <li>Increased the default grow distance of the Inert Seed from 3 to 4 blocks.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Added a recipe for the Mutator.</li>
+                <li>Fixed the Inert Seed's size becoming negative.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.5.1">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.5.1</h2>
+                <span class="text-body-secondary">26 August 2019</span>
+            </div>
+            <div class="release-summary"><p class="mb-0">Major update with new content.</p></div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added a new machine, the Mutator, complete with redstone manipulation, inventory insertion and CraftTweaker integration.</li>
+                <li>Added new JEI integration for Mutator recipes.</li>
+                <li>Removed most Mutation Paste recipes, as the Mutator takes care of that now.</li>
+                <li>Added new JEI integration for Nether Portal recipes.</li>
+                <li>Added new JEI integration for Puller recipes.</li>
+                <li>Added new JEI integration for Charger recipes.</li>
+                <li>The Former now works much faster and is useful.</li>
+                <li>Added a sound to all machines that are trying to work but have no energy.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Changed Gaseous Frames to react to redstone signal.</li>
+                <li>Changed the output of Crushing recipes to behave less erratically. They should now spawn closer to the Crushing Block and always at an empty location, but still with some random speed.</li>
+                <li>Made Repairing Paste work with all items by default. You can still remove recipes with CraftTweaker.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Fixed filtered Puller recipes having the wrong probability.</li>
+                <li>Fixed the Separator item's wrong positioning in GUIs.</li>
+            </ul>
+            <h3 class="other">Other</h3>
+            <ul>
+                <li><strong>Massive overhaul</strong> of the JEI integration system, making it much easier to integrate JEI in recipes in the future. You might notice some changes in recipes and recipe catalysts in existing recipes.</li>
+                <li>Removed the recipes JSON in favor of CraftTweaker.</li>
+                <li>CraftTweaker methods changed:
+                    <ul>
+                        <li>Crushing recipes can now have multiple inputs.</li>
+                        <li>Grinding recipes can now have multiple inputs and outputs.</li>
+                    </ul>
+                </li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.4.2">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.4.2</h2>
+                <span class="text-body-secondary">30 June 2019</span>
+            </div>
+            <div class="release-summary"><p class="mb-0">Couple of bug fixes.</p></div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added the ingredient block list for all the multiblock machines into the Book of the Well.</li>
+                <li>Added Glass Bottles as an output of charging a Power Crystal with EXP Bottles.</li>
+                <li>Added the Gravity Block's range to its item description.</li>
+                <li>Added the sky access requirement to the Mysterious Fertilizer item description.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Added oredict <code>dustSalt</code> for salt.</li>
+                <li>Fixed Heat Furnace setting itself on fire.</li>
+                <li>Fixed Heat Furnace ignoring item metadata.</li>
+                <li>Fixed Puller ignoring filter metadata.</li>
+                <li>Fixed Puller ignoring recipe metadata.</li>
+                <li>Fixed Puller not being turned off by powering the 8 Heat Blocks.</li>
+                <li>Fixed Puller not requiring vertical Amplifying Tubes.</li>
+                <li>Fixed Separator not requiring vertical Amplifying Tubes.</li>
+                <li>Fixed Fertile Soil spamming grows without checking for some conditions. This caused some crashes or bugs with different growables.</li>
+                <li>Fixed more conflicting Mutation Paste recipes (changed: Jungle Sapling and Brown Mushroom).</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.4.1">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.4.1</h2>
+                <span class="text-body-secondary">26 May 2019</span>
+            </div>
+            <div class="release-summary"><p class="mb-0">Couple of bug and recipe fixes.</p></div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added Graft Boxes.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Increased the resistance and hardness of</li>
+                <li>Added an upgrade recipe for the Stabilizer and the Heavy Stabilizer.</li>
+                <li>Changed some of the recipes of the Anima Core.</li>
+                <li>Removed the duplicated Core recipes.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Added a JEI explanation on how to get the Anima Core.</li>
+                <li>Fixed the broken Ink Block and Ink Sack recipes.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.4">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.4</h2>
+                <span class="text-body-secondary">23 May 2019</span>
+            </div>
+            <div class="release-summary">
+                <p class="mb-0">Modpack makers: the <code>recipes.json</code> file was updated again (with a new
+                    crushing recipe: meat_block → hamburger × 4), so either reset it (by deleting or renaming it) or
+                    risk the new recipes not being added.</p>
+            </div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added Mutation Paste recipes to transform Raw Meat items into other Raw Meat items.</li>
+                <li>Added two new items, the Hamburger, which is a Raw Meat item, and the Cooked Hamburger, which can be obtained by cooking a Hamburger.</li>
+                <li>Added a couple of new resource blocks: the Ink Block, the Plumage Block, the Pearl Block and the Meat Block, which can be crushed into Hamburgers.</li>
+                <li>Added a new core, the Anima Core, mainly for blocks of drops of living entities.</li>
+                <li>Added a new block, the Inert Seed, which when placed on the ground and standing near it, will grow into an Anima Core. The more players near it the faster it will grow.</li>
+                <li>Changed some core recipes from other cores to the Anima Core and added recipes for Meat Block, Ink Block, Slime Block, Compressed Wool and Plumage Block to the Anima Core.</li>
+                <li>Added the Grit Vase, which spawns a Block Breaking Tree when supplied with Mysterious Fertilizer.</li>
+                <li>Added a new block, the Gaseous Frame, a block that becomes passable when right-clicked. It also makes passable every other Gaseous Frame connected to it.</li>
+                <li>Added a comparator redstone output to Light Collectors.</li>
+                <li>Added a new loot kit, the Guardian Loot Kit.</li>
+                <li>Added a config to disable the Book Ritual.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Added a vertical recipe to the Amplifying Tube recipe.</li>
+                <li>Changed the Onyx in the Charger recipe to Smooth Onyx.</li>
+                <li>Changed the damage dealt by filling rods from 1 heart to half a heart.</li>
+                <li>Removed the requirement of sneaking from the book ritual.</li>
+                <li>Removed the damage from the lightning from the book ritual.</li>
+                <li>Added a new feature to Stabilizers: they will also reduce the total time needed to turn a Core.</li>
+                <li>Decreased the chance of the Heat Furnace consuming water for low count stacks.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Fixed the book not working in creative.</li>
+                <li>Fixed the Freezer converting non-source blocks.</li>
+                <li>Fixed Quartz Ore and Glowstone Ore being instantly broken.</li>
+                <li>Fixed a couple of conflicting Mutation Paste recipes.</li>
+                <li>Added Puller Filters description to the Book.</li>
+                <li>Added OreDict for various blocks and ingots of metals.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.3.1">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.3.1</h2>
+                <span class="text-body-secondary">25 April 2019</span>
+            </div>
+            <div class="release-summary"><p class="mb-0">Small bugfix patch.</p></div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added a new Plumage Block.</li>
+                <li>Added a couple more burst seeds (Cobblestone, Gravel and Endstone).</li>
+                <li>Added a more detailed explanation of the Heat Furnace to the Hearthwell book.</li>
+                <li>Added a chance for the Fertile Soil to change dirt to grass around it.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Increased the time it takes to break protection blocks and increased their resistance further.</li>
+                <li>Changed the breaking sounds of a lot of blocks.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Re-added core transparency to fix custom cores.</li>
+                <li>Removed coring possibility to use result blocks as catalyst blocks when air is one of the possibilities. This improves clarification.</li>
+                <li>Removed the possibility of enchanting Repairing Paste.</li>
+                <li>Fixed crashes when throwing items into the nether portal.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.3">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.3</h2>
+                <span class="text-body-secondary">11 April 2019</span>
+            </div>
+            <div class="release-summary">
+                <p>Hearthwell 0.3 is out, and is looking real close to 1.0. This patch finally adds definitive in-game
+                    documentation for everything, I hope.</p>
+                <p>The long awaited CraftTweaker support is out, except for the creation of custom cores. That may be
+                    coming in the future; all of this is still new. See the <a href="ct.html">CraftTweaker
+                    documentation</a>.</p>
+                <p>The config file was also revamped, it was way too messy. I am very sorry to all those that lost
+                    their configs, I think we can all agree that progress demanded it!</p>
+                <p class="mb-0">Be sure to report any bugs found, and post your suggestions on GitHub or Discord!</p>
+            </div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Added CraftTweaker support.</li>
+                <li>Added a complete in-game guide of the mod.</li>
+                <li>Added the Tray block, a simple item tray that functions as a shelf or, when placed near a Gravity Block or a Setter, will act as a whitelist filter for those blocks.</li>
+                <li>Added the Former block, a new machine made more towards the Skyblock audience. The Former will slowly expand into a stone, flat surfaced, round and deep island around it.</li>
+                <li>Added a simple way to get the Hearthwell Patchouli book. You only need two wooden pressure plates, one on each hand. Then, while looking directly up and sneaking, say a prayer to the gods containing the words "poor", "please", "send", "book", "gods", and smash the pressure plates together with right click! If the gods are merciful they will send you a book explaining the concepts of the mod.</li>
+                <li>Added two new seeds: the Seed of the Nether and the Seed of the End.</li>
+                <li>Added the ability for Fertile Soil to sustain and grow Bushes. Useful for mod compatibility.</li>
+                <li>Added a light value to the Scorch Glass.</li>
+                <li>Added a light value to the Light Collectors when charged (duh). More charge = more light.</li>
+                <li>Added: right click a Light Collector with an Imprisoned Light to automatically charge it, losing the Imprisoned Light.</li>
+                <li>Added Gaseous Sand, a block with no hitbox.</li>
+                <li>Added Gaseous Glass, a transparent block with no hitbox.</li>
+                <li>Mysterious Leaves are now Leaves.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Added a chance for dirt near Fertilized Soil to transform into Grass.</li>
+                <li>Changed the texture of the Scorch Glass.</li>
+                <li>Changed the default option <code>powerCrystalDropsWhenEmpty</code> to false.</li>
+                <li>Changed the organization of the configuration file. (It now has categories.)</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Fixed a bug where cores became translucent, maybe?</li>
+                <li>Fixed a bug where the Power Crystals were not having the right traits.</li>
+                <li>Fixed a bug where the Setter was not getting powered.</li>
+                <li>Fixed the Setter's wrong description.</li>
+                <li>Added a recipe to the Spider Loot Kit.</li>
+                <li>Fixed Amplifying Tubes creating particles at night in servers for the fourth time!!</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.2.1">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.2.1</h2>
+                <span class="text-body-secondary">5 March 2019</span>
+            </div>
+            <div class="release-summary">
+                <p class="mb-0">Small stabilisation patch, with a couple of bug fixes. Added a bit more documentation.
+                    Slow and steady.</p>
+            </div>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Added a way to prevent the Gravity, Anti-Gravity, Separator, Puller, Nourisher and Charger machines from working by applying a redstone signal.
+                    <ul>
+                        <li>To prevent a Charger from working, a redstone signal can also be applied to the surrounding 4 Gravity Blocks.</li>
+                        <li>To prevent a Puller from working, a redstone signal can also be applied to the surrounding 9 Heat Blocks.</li>
+                        <li>To prevent a Separator from working, a redstone signal can also be applied to the Heat Block underneath.</li>
+                    </ul>
+                </li>
+                <li>Added hopper support to the Dust Picking Table. Hoppers can now insert Mysterious Dust into the picking table, if it is empty.</li>
+                <li>Changed how Dust Pickers work. They now have more durability but will not always yield a result. On average the time spent should be shorter, but the tool has less actual durability.</li>
+                <li>Changed the Anti-Gravity Block to only affect players, since using various Gravity Blocks can already lift items. This fixes a large number of bugs and prevents others with other mods' entities.</li>
+                <li>Changed the name of Core Stabilisers to Medium Core Stabilisers.</li>
+                <li>Changed how much each stabiliser... stabilises. Light Stabilisers now have a 50% chance of preventing the drop of consumed blocks, and Medium Stabilisers a 75% chance.</li>
+                <li>Changed recipe of Onyx. Swapped Stone for Cobblestone to make sense with other recipes.</li>
+                <li>Changed recipes that turn a bricks block back into the block that created them to only need one block.</li>
+                <li>Changed the amount of glowstone that Light Collectors drop.</li>
+                <li>Changed the default range of the Freezer to 2, down from 5.</li>
+                <li>Changed Dust Pickers' anvil repair materials to also include Soulsteel.</li>
+                <li>Removed the Powered Gravity and Powered Anti-Gravity Blocks.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Fixed Displacer getting tons of Silk Touch enchantments. (Maybe should've left that in.)</li>
+                <li>Fixed localization problem with Liquid Souls.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.2">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.2</h2>
+                <span class="text-body-secondary">27 February 2019</span>
+            </div>
+            <div class="release-summary">
+                <p>Hearthwell 0.2 is out now, and with it some more documentation! Along with the new stuff:</p>
+                <ul class="mb-0">
+                    <li>A new power system, composed of the Power Crystals and the Charger multiblock to charge them
+                        when they deplete. Power Crystals have different parts that require different ingredients;
+                        it's a dynamic recipe. Power Crystals also have traits, like range and purity.</li>
+                    <li>A new block placer called Setter, that will place items that fly past it, with configurable
+                        range in game.</li>
+                    <li>3 improved stabilisers, including one that really does its job well.</li>
+                    <li>Many fixes and new tweakable recipes!</li>
+                </ul>
+            </div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>To enable the <code>hwell_recipes.json</code> file and be able to change recipes, you must now enable <code>customRecipesEnabled</code> in the config!</li>
+                <li>Added a new machine block, the Setter. When an item passes through its range, the Setter will try to place that block down.
+                    <ul>
+                        <li>It has a default range of 4 blocks, which can be increased and decreased by placing Moonstone or Azurite (or Smooth Azurite) blocks in the remaining 5 blocks that surround it (each Moonstone and Azurite Block changes range by 1).</li>
+                        <li>The range may also be moved further away, in the same direction, by placing Crystal Blocks the same way (each Crystal Block changes range by 2).</li>
+                        <li>The Setter requires 15 energy per operation.</li>
+                        <li>The default range may be changed in the config.</li>
+                    </ul>
+                </li>
+                <li>Added two new Stabiliser blocks, and tweaked the existing one's recipe.
+                    <ul>
+                        <li>There are now three stabilisers: the Light Stabiliser, the Stabiliser and the Heavy Stabiliser.</li>
+                        <li>They will prevent blocks near cores from dropping by 33%, 66% and 100% respectively.</li>
+                    </ul>
+                </li>
+                <li>Added a new source of power: the Power Crystal.
+                    <ul>
+                        <li>Can be right clicked in the world to place it. Will provide power for nearby machines.</li>
+                        <li>Requires 3 parts to craft: the Nucleus, the Relay and the Screen.</li>
+                        <li>Can be crafted with different materials for each part, so it has many crafting combinations.</li>
+                        <li>Power Crystals have three traits: power, range and purity.</li>
+                        <li>Power simply means more total power available. Range is the range at which a Power Crystal can deliver power.</li>
+                        <li>Purity affects power lost by distance. More purity means less power lost when charging a machine from a distance.</li>
+                        <li>Different parts affect the traits differently.</li>
+                    </ul>
+                </li>
+                <li>Added a new block: the Charger.
+                    <ul>
+                        <li>Charges Power Crystals.</li>
+                        <li>Requires a multiblock structure.</li>
+                        <li>Right click to insert the crystal, then throw items with Potency into the machine and the potency will be extracted and inserted into the crystal.</li>
+                        <li>Some items might not be fully consumed. The unpotent remainder will be spat out from the top of the Charger.</li>
+                    </ul>
+                </li>
+                <li>Added configuration for the Nourisher: energy consumption, range, cooldown and target selection.</li>
+                <li>Changed the Boxer to no longer require redstone to work. Instead, a redstone signal will prevent it from working.</li>
+                <li>Changed many default power consumptions to reflect changes in power usage.</li>
+                <li>Changed the Loot Kit Producer to require energy.</li>
+            </ul>
+            <h3 class="balance">Balance</h3>
+            <ul>
+                <li>Mysterious Bushes now grow much slower near other Mysterious Bushes.</li>
+                <li>Reduced the number of boxes a Boxer spawns to 32. This may be changed in the config.</li>
+                <li>All entities will now, by default, be prevented from traveling to the nether by any means. This may be changed in the config.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Fixed a bug with the Dust Picker Holder where sometimes a player was unable to retrieve dust pickers. (FINALLY!!)</li>
+                <li>Fixed bad localization when interacting with other mods.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.1.1">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.1.1</h2>
+                <span class="text-body-secondary">18 February 2019</span>
+            </div>
+            <div class="release-summary">
+                <p class="mb-0">"Small" update to Hearthwell but a huge difference to modpacks! Don't forget to
+                    delete your recipes JSON config file.</p>
+            </div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>You can now add your own Custom Core Blocks, and even customize two of their colors!</li>
+                <li>Changed Mysterious Bushes to be more valuable when full grown.</li>
+                <li>Added a config to change the probability of a Puller filter pulling filtered items (default is 50%).</li>
+                <li>Added Quartz and Prismarine burst seeds.</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v0.1">
+            <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2>0.1</h2>
+                <span class="text-body-secondary">15 February 2019</span>
+            </div>
+            <h3 class="new">New stuff</h3>
+            <ul>
+                <li>Hearthwell successfully runs on servers now.</li>
+                <li>Added particles to blocks being consumed by core blocks (or maybe fixed, idk).</li>
+                <li>Added particles to tubes when they are correctly placed and have a correct recipe.</li>
+                <li>Loot kits left on the ground will now hatch after a specified amount of time (default is half a minute).</li>
+                <li>Added a config JSON file with many recipes.</li>
+                <li>Added a Block of Skin Hide.</li>
+                <li>Greatly decreased overall tube recipe speed, particularly in higher tube counts.</li>
+            </ul>
+            <h3 class="fixes">Bug fixes</h3>
+            <ul>
+                <li>Fixed Separator weird item interaction.</li>
+                <li>Fixed range of Gravity Blocks being one less in the positive directions.</li>
+                <li>Fixed some unlocalized names.</li>
+                <li>Fixed the wrong name in the info file.</li>
+                <li>Leaves are now not leaves. (They are just normal blocks; this fixes weird leaf behaviour for now.)</li>
+                <li>Fixed Heat Furnaces ignoring metadata.</li>
+                <li>Fixed core blocks not accepting consumable blocks from all 6 directions.</li>
+            </ul>
+        </article>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
